@@ -1,0 +1,7 @@
+{
+  "id": "5ddf7352-1384-41ff-9e8d-6fe1f4a4d7e9",
+  "schema": 1,
+  "version": "1.0.0",
+  "runtime": "CPython 3.11.x",
+  "example": "Title: Paper garden\nStatus: ready\n"
+}
